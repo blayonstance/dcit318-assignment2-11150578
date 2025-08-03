@@ -1,0 +1,14 @@
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\bin\Debug\net8.0\abstractclassesandmethods.exe
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\bin\Debug\net8.0\abstractclassesandmethods.deps.json
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\bin\Debug\net8.0\abstractclassesandmethods.runtimeconfig.json
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\bin\Debug\net8.0\abstractclassesandmethods.dll
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\bin\Debug\net8.0\abstractclassesandmethods.pdb
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.AssemblyInfoInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.AssemblyInfo.cs
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.csproj.CoreCompileInputs.cache
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.dll
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\refint\abstractclassesandmethods.dll
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.pdb
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\abstractclassesandmethods.genruntimeconfig.cache
+C:\Users\bhell\Desktop\dcit318-assignment2-11150578\abstractclassesandmethods\obj\Debug\net8.0\ref\abstractclassesandmethods.dll
